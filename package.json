@@ -1,0 +1,22 @@
+{
+  "name": "bun-app-01",
+  "module": "main.tsx",
+  "type": "module",
+  "scripts": {
+    "build": "bun run clean && bun build main.tsx --outdir dist --target browser && cp public/index.html dist/",
+    "clean": "rm -rf dist",
+    "dev": "vite"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.2",
+    "@types/bun": "latest",
+    "vite": "^7.2.7"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "preact": "^10.28.0",
+    "preact-render-to-string": "^6.6.3"
+  }
+}
